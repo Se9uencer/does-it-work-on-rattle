@@ -1,0 +1,802 @@
+[
+ {
+  "name": "hashbrown",
+  "version": "0.17.2",
+  "sha256": "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc",
+  "downloads": 3630836781,
+  "edition": "2024",
+  "rs_files": 39
+ },
+ {
+  "name": "syn",
+  "version": "3.0.10",
+  "sha256": "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79",
+  "downloads": 3595597598,
+  "edition": "2021",
+  "rs_files": 96
+ },
+ {
+  "name": "getrandom",
+  "version": "0.4.4",
+  "sha256": "5f75376cdd048a779756122d303fbc591883b726d51683b0d6f681990d188f3f",
+  "downloads": 3105015942,
+  "edition": "2024",
+  "rs_files": 39
+ },
+ {
+  "name": "bitflags",
+  "version": "2.13.2",
+  "sha256": "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06",
+  "downloads": 2609862220,
+  "edition": "2021",
+  "rs_files": 51
+ },
+ {
+  "name": "rand_core",
+  "version": "0.10.1",
+  "sha256": "63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69",
+  "downloads": 2580131468,
+  "edition": "2024",
+  "rs_files": 9
+ },
+ {
+  "name": "rand",
+  "version": "0.10.5",
+  "sha256": "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7",
+  "downloads": 2555799375,
+  "edition": "2024",
+  "rs_files": 29
+ },
+ {
+  "name": "base64",
+  "version": "0.23.1",
+  "sha256": "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5",
+  "downloads": 2307421181,
+  "edition": "2021",
+  "rs_files": 26
+ },
+ {
+  "name": "libc",
+  "version": "0.2.191",
+  "sha256": "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a",
+  "downloads": 2264977362,
+  "edition": "2021",
+  "rs_files": 444
+ },
+ {
+  "name": "quote",
+  "version": "1.0.47",
+  "sha256": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
+  "downloads": 2252111351,
+  "edition": "2021",
+  "rs_files": 17
+ },
+ {
+  "name": "proc-macro2",
+  "version": "1.0.107",
+  "sha256": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9",
+  "downloads": 2238971675,
+  "edition": "2021",
+  "rs_files": 22
+ },
+ {
+  "name": "windows-sys",
+  "version": "0.101.0",
+  "sha256": "eed2df9f5f458664c87437f6758f0d93085b06433bf66b2b84c23c19f3d2012c",
+  "downloads": 2210380571,
+  "edition": "2024",
+  "rs_files": 249
+ },
+ {
+  "name": "indexmap",
+  "version": "2.15.0",
+  "sha256": "79f7d9f3c5adb32b20c91a75e49ba642d67cf8a0c3df7432e685f2bfefa14b78",
+  "downloads": 2171845944,
+  "edition": "2024",
+  "rs_files": 33
+ },
+ {
+  "name": "thiserror-impl",
+  "version": "2.0.21",
+  "sha256": "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524",
+  "downloads": 2170946453,
+  "edition": "2021",
+  "rs_files": 11
+ },
+ {
+  "name": "thiserror",
+  "version": "2.0.21",
+  "sha256": "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e",
+  "downloads": 2170817274,
+  "edition": "2021",
+  "rs_files": 57
+ },
+ {
+  "name": "itertools",
+  "version": "0.16.0",
+  "sha256": "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8",
+  "downloads": 2103649618,
+  "edition": "2018",
+  "rs_files": 77
+ },
+ {
+  "name": "cfg-if",
+  "version": "1.0.5",
+  "sha256": "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600",
+  "downloads": 2037100479,
+  "edition": "2018",
+  "rs_files": 2
+ },
+ {
+  "name": "memchr",
+  "version": "2.8.4",
+  "sha256": "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36",
+  "downloads": 2018326058,
+  "edition": "2021",
+  "rs_files": 45
+ },
+ {
+  "name": "unicode-ident",
+  "version": "1.0.27",
+  "sha256": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
+  "downloads": 1990108286,
+  "edition": "2021",
+  "rs_files": 11
+ },
+ {
+  "name": "serde",
+  "version": "1.0.230",
+  "sha256": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9",
+  "downloads": 1968514386,
+  "edition": "2021",
+  "rs_files": 25
+ },
+ {
+  "name": "regex-syntax",
+  "version": "0.8.12",
+  "sha256": "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6",
+  "downloads": 1929113161,
+  "edition": "2021",
+  "rs_files": 34
+ },
+ {
+  "name": "itoa",
+  "version": "1.0.19",
+  "sha256": "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4",
+  "downloads": 1911017831,
+  "edition": "2021",
+  "rs_files": 4
+ },
+ {
+  "name": "rand_chacha",
+  "version": "0.10.0",
+  "sha256": "3e6af7f3e25ded52c41df4e0b1af2d047e45896c2f3281792ed68a1c243daedb",
+  "downloads": 1898021257,
+  "edition": "2024",
+  "rs_files": 3
+ },
+ {
+  "name": "serde_derive",
+  "version": "1.0.230",
+  "sha256": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e",
+  "downloads": 1876662171,
+  "edition": "2021",
+  "rs_files": 28
+ },
+ {
+  "name": "serde_json",
+  "version": "1.0.157",
+  "sha256": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc",
+  "downloads": 1876275163,
+  "edition": "2021",
+  "rs_files": 71
+ },
+ {
+  "name": "autocfg",
+  "version": "1.5.2",
+  "sha256": "107d767ae7f210ff0fc54d5c3a5b82d419af40bac5d038cc0a8a85c1c9720d0c",
+  "downloads": 1781132621,
+  "edition": null,
+  "rs_files": 15
+ },
+ {
+  "name": "heck",
+  "version": "0.5.0",
+  "sha256": "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea",
+  "downloads": 1777880460,
+  "edition": "2021",
+  "rs_files": 9
+ },
+ {
+  "name": "log",
+  "version": "0.4.35",
+  "sha256": "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c",
+  "downloads": 1769676324,
+  "edition": "2021",
+  "rs_files": 12
+ },
+ {
+  "name": "once_cell",
+  "version": "1.21.4",
+  "sha256": "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50",
+  "downloads": 1764018631,
+  "edition": "2021",
+  "rs_files": 18
+ },
+ {
+  "name": "cc",
+  "version": "1.15.0",
+  "sha256": "6bcc41d6ea6a5a81790848dd0b869637a838ca83a3947105d9d9e415cb25f915",
+  "downloads": 1755857939,
+  "edition": "2021",
+  "rs_files": 23
+ },
+ {
+  "name": "regex-automata",
+  "version": "0.4.19",
+  "sha256": "41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158",
+  "downloads": 1721518084,
+  "edition": "2021",
+  "rs_files": 100
+ },
+ {
+  "name": "socket2",
+  "version": "0.6.7",
+  "sha256": "6c82ecb6d3ec0fdcb95f7888314ae961077031c05fb6977ed0f27dab5433f17b",
+  "downloads": 1704731663,
+  "edition": "2021",
+  "rs_files": 6
+ },
+ {
+  "name": "smallvec",
+  "version": "1.16.7",
+  "sha256": "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b",
+  "downloads": 1693173114,
+  "edition": "2018",
+  "rs_files": 4
+ },
+ {
+  "name": "digest",
+  "version": "0.11.3",
+  "sha256": "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2",
+  "downloads": 1648867790,
+  "edition": "2024",
+  "rs_files": 17
+ },
+ {
+  "name": "rustix",
+  "version": "1.1.6",
+  "sha256": "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa",
+  "downloads": 1623116429,
+  "edition": "2021",
+  "rs_files": 318
+ },
+ {
+  "name": "block-buffer",
+  "version": "0.12.3",
+  "sha256": "43e7eabd7bc4da18c621ff9b7b3c6709f373bc4894616cdc37a72d4cf98b5e88",
+  "downloads": 1616454717,
+  "edition": "2024",
+  "rs_files": 4
+ },
+ {
+  "name": "aho-corasick",
+  "version": "1.1.5",
+  "sha256": "c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba",
+  "downloads": 1589757295,
+  "edition": "2021",
+  "rs_files": 32
+ },
+ {
+  "name": "regex",
+  "version": "1.13.2",
+  "sha256": "9807af0e638c12e753aa1b4e601791bf2a8f71274023c8bbeec12fc149950857",
+  "downloads": 1587267452,
+  "edition": "2021",
+  "rs_files": 22
+ },
+ {
+  "name": "cpufeatures",
+  "version": "0.3.2",
+  "sha256": "792875f53bfca91efff5671af88fdc4e2522c9f2252002f23045316c3aaaba4f",
+  "downloads": 1586238844,
+  "edition": "2024",
+  "rs_files": 9
+ },
+ {
+  "name": "linux-raw-sys",
+  "version": "0.12.1",
+  "sha256": "32a66949e030da00e8c7d4434b251670a91556f4144941d37452769c25d58a53",
+  "downloads": 1529524503,
+  "edition": "2021",
+  "rs_files": 462
+ },
+ {
+  "name": "ryu",
+  "version": "1.0.23",
+  "sha256": "9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f",
+  "downloads": 1507378000,
+  "edition": "2021",
+  "rs_files": 28
+ },
+ {
+  "name": "clap",
+  "version": "4.6.10",
+  "sha256": "50066ca966813ca8957ee15361752f19424a8ff620dbe9c8993d9f99d99b04b3",
+  "downloads": 1494889751,
+  "edition": "2024",
+  "rs_files": 85
+ },
+ {
+  "name": "parking_lot_core",
+  "version": "0.10.0",
+  "sha256": "9cfff060068cc18aa7815010fcaf80c68c7fb9e85fc7f5c0f9bf142c21d19826",
+  "downloads": 1485031518,
+  "edition": "2024",
+  "rs_files": 17
+ },
+ {
+  "name": "bytes",
+  "version": "1.12.2",
+  "sha256": "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c",
+  "downloads": 1479095807,
+  "edition": "2021",
+  "rs_files": 32
+ },
+ {
+  "name": "sha2",
+  "version": "0.11.3",
+  "sha256": "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c",
+  "downloads": 1477147438,
+  "edition": "2024",
+  "rs_files": 27
+ },
+ {
+  "name": "pin-project-lite",
+  "version": "0.2.19",
+  "sha256": "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe",
+  "downloads": 1463212581,
+  "edition": "2018",
+  "rs_files": 64
+ },
+ {
+  "name": "mio",
+  "version": "1.2.6",
+  "sha256": "2cdc282e00476816b4c0672d24e3cbf09caf9fef4916d8910fd9ffcefaebdc0b",
+  "downloads": 1453069287,
+  "edition": "2021",
+  "rs_files": 64
+ },
+ {
+  "name": "http",
+  "version": "1.6.0",
+  "sha256": "a07dc2d082802d1782faa5b3c8ac252f3a4fc89f51e76c3f37dc2d1a5b857c05",
+  "downloads": 1451762472,
+  "edition": "2021",
+  "rs_files": 25
+ },
+ {
+  "name": "parking_lot",
+  "version": "0.13.0",
+  "sha256": "a9cf937ca4e1d0b7578784559063422fc39ae7c5a00f02471f2614d5486fd226",
+  "downloads": 1450195477,
+  "edition": "2024",
+  "rs_files": 16
+ },
+ {
+  "name": "windows_x86_64_msvc",
+  "version": "0.53.1",
+  "sha256": "d6bbff5f0aada427a1e5a6da5f1f98158182f26556f345ac9e04d36d0ebed650",
+  "downloads": 1449557613,
+  "edition": "2021",
+  "rs_files": 2
+ },
+ {
+  "name": "crypto-common",
+  "version": "0.2.2",
+  "sha256": "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453",
+  "downloads": 1435469727,
+  "edition": "2024",
+  "rs_files": 3
+ },
+ {
+  "name": "strsim",
+  "version": "0.11.1",
+  "sha256": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+  "downloads": 1433225259,
+  "edition": null,
+  "rs_files": 3
+ },
+ {
+  "name": "num-traits",
+  "version": "0.2.19",
+  "sha256": "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841",
+  "downloads": 1430471055,
+  "edition": "2021",
+  "rs_files": 21
+ },
+ {
+  "name": "version_check",
+  "version": "0.9.5",
+  "sha256": "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a",
+  "downloads": 1423815915,
+  "edition": null,
+  "rs_files": 4
+ },
+ {
+  "name": "either",
+  "version": "1.19.0",
+  "sha256": "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be",
+  "downloads": 1411904605,
+  "edition": "2021",
+  "rs_files": 5
+ },
+ {
+  "name": "winnow",
+  "version": "1.0.5",
+  "sha256": "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef",
+  "downloads": 1396723059,
+  "edition": "2021",
+  "rs_files": 100
+ },
+ {
+  "name": "windows_x86_64_gnu",
+  "version": "0.53.1",
+  "sha256": "9c3842cdd74a865a8066ab39c8a7a473c0778a3f29370b5fd6b4b9aa7df4a499",
+  "downloads": 1396317116,
+  "edition": "2021",
+  "rs_files": 2
+ },
+ {
+  "name": "windows-targets",
+  "version": "0.53.5",
+  "sha256": "4945f9f551b88e0d65f3db0bc25c33b8acea4d9e41163edf90dcd0b19f9069f3",
+  "downloads": 1391694927,
+  "edition": "2021",
+  "rs_files": 1
+ },
+ {
+  "name": "windows_aarch64_msvc",
+  "version": "0.53.1",
+  "sha256": "b9d782e804c2f632e395708e99a94275910eb9100b2114651e04744e9b125006",
+  "downloads": 1387023438,
+  "edition": "2021",
+  "rs_files": 2
+ },
+ {
+  "name": "windows_i686_msvc",
+  "version": "0.53.1",
+  "sha256": "1e7ac75179f18232fe9c285163565a57ef8d3c89254a30685b57d83a38d326c2",
+  "downloads": 1383523412,
+  "edition": "2021",
+  "rs_files": 2
+ },
+ {
+  "name": "windows_i686_gnu",
+  "version": "0.53.1",
+  "sha256": "960e6da069d81e09becb0ca57a65220ddff016ff2d6af6a223cf372a506593a3",
+  "downloads": 1381309663,
+  "edition": "2021",
+  "rs_files": 2
+ },
+ {
+  "name": "semver",
+  "version": "1.0.28",
+  "sha256": "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd",
+  "downloads": 1376883544,
+  "edition": "2021",
+  "rs_files": 15
+ },
+ {
+  "name": "tokio",
+  "version": "1.54.2",
+  "sha256": "f7702d3d4e86c25d85d951165f46c3ca888d603a63ed730268bec62f60d67312",
+  "downloads": 1374939359,
+  "edition": "2021",
+  "rs_files": 573
+ },
+ {
+  "name": "lock_api",
+  "version": "0.5.0",
+  "sha256": "65d91b22da179613dcf4d6ec8349563f52a363f6849e03b00dd0a185ec4a59af",
+  "downloads": 1361105450,
+  "edition": "2024",
+  "rs_files": 8
+ },
+ {
+  "name": "anyhow",
+  "version": "1.0.105",
+  "sha256": "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902",
+  "downloads": 1344107167,
+  "edition": "2021",
+  "rs_files": 36
+ },
+ {
+  "name": "zerocopy",
+  "version": "0.8.66",
+  "sha256": "cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a",
+  "downloads": 1340201719,
+  "edition": "2021",
+  "rs_files": 142
+ },
+ {
+  "name": "futures-core",
+  "version": "0.3.34",
+  "sha256": "92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e",
+  "downloads": 1337415793,
+  "edition": "2018",
+  "rs_files": 7
+ },
+ {
+  "name": "lazy_static",
+  "version": "1.5.1",
+  "sha256": "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb",
+  "downloads": 1335028768,
+  "edition": null,
+  "rs_files": 10
+ },
+ {
+  "name": "windows_aarch64_gnullvm",
+  "version": "0.53.1",
+  "sha256": "a9d8416fa8b42f5c947f8482c43e7d89e73a173cead56d044f6a56104a6d1b53",
+  "downloads": 1328730244,
+  "edition": "2021",
+  "rs_files": 2
+ },
+ {
+  "name": "windows_x86_64_gnullvm",
+  "version": "0.53.1",
+  "sha256": "0ffa179e2d07eee8ad8f57493436566c7cc30ac536a3379fdf008f47f6bb7ae1",
+  "downloads": 1328608773,
+  "edition": "2021",
+  "rs_files": 2
+ },
+ {
+  "name": "toml",
+  "version": "1.2.3+spec-1.1.0",
+  "sha256": "26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073",
+  "downloads": 1323408855,
+  "edition": "2024",
+  "rs_files": 39
+ },
+ {
+  "name": "futures-util",
+  "version": "0.3.34",
+  "sha256": "0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc",
+  "downloads": 1321036718,
+  "edition": "2018",
+  "rs_files": 186
+ },
+ {
+  "name": "shlex",
+  "version": "2.0.1",
+  "sha256": "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba",
+  "downloads": 1320880463,
+  "edition": "2018",
+  "rs_files": 2
+ },
+ {
+  "name": "futures-task",
+  "version": "0.3.34",
+  "sha256": "cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd",
+  "downloads": 1317584384,
+  "edition": "2018",
+  "rs_files": 7
+ },
+ {
+  "name": "slab",
+  "version": "0.4.12",
+  "sha256": "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5",
+  "downloads": 1317294179,
+  "edition": "2018",
+  "rs_files": 5
+ },
+ {
+  "name": "idna",
+  "version": "1.1.0",
+  "sha256": "3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de",
+  "downloads": 1316825990,
+  "edition": "2018",
+  "rs_files": 11
+ },
+ {
+  "name": "typenum",
+  "version": "1.20.1",
+  "sha256": "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20",
+  "downloads": 1313990667,
+  "edition": "2018",
+  "rs_files": 15
+ },
+ {
+  "name": "miniz_oxide",
+  "version": "0.9.1",
+  "sha256": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c",
+  "downloads": 1312020417,
+  "edition": "2021",
+  "rs_files": 14
+ },
+ {
+  "name": "scopeguard",
+  "version": "1.2.0",
+  "sha256": "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49",
+  "downloads": 1307262177,
+  "edition": null,
+  "rs_files": 2
+ },
+ {
+  "name": "fastrand",
+  "version": "2.5.0",
+  "sha256": "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223",
+  "downloads": 1301410465,
+  "edition": "2018",
+  "rs_files": 5
+ },
+ {
+  "name": "hyper",
+  "version": "1.13.1",
+  "sha256": "0b4103e2402359816f712c8d94e2258d6a1af36030e67bdec27448b22526eb0c",
+  "downloads": 1297137284,
+  "edition": "2021",
+  "rs_files": 64
+ },
+ {
+  "name": "rustls",
+  "version": "0.23.49",
+  "sha256": "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f",
+  "downloads": 1287513084,
+  "edition": "2021",
+  "rs_files": 110
+ },
+ {
+  "name": "percent-encoding",
+  "version": "2.3.2",
+  "sha256": "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220",
+  "downloads": 1280063211,
+  "edition": "2018",
+  "rs_files": 2
+ },
+ {
+  "name": "crossbeam-utils",
+  "version": "0.8.23",
+  "sha256": "a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6",
+  "downloads": 1277321185,
+  "edition": "2021",
+  "rs_files": 24
+ },
+ {
+  "name": "generic-array",
+  "version": "1.4.5",
+  "sha256": "337d46834ee672ab3e48caca2cb0c78cc174fb12b3a68d0d88f99a0519a5e36e",
+  "downloads": 1269945454,
+  "edition": "2021",
+  "rs_files": 23
+ },
+ {
+  "name": "equivalent",
+  "version": "1.0.3",
+  "sha256": "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826",
+  "downloads": 1268840016,
+  "edition": null,
+  "rs_files": 1
+ },
+ {
+  "name": "http-body",
+  "version": "1.1.0",
+  "sha256": "ca2a8f2913ee65f60facd6a5905613afaa448497a0230cc41ce022d93290bc2c",
+  "downloads": 1249977249,
+  "edition": "2018",
+  "rs_files": 4
+ },
+ {
+  "name": "toml_datetime",
+  "version": "1.1.3+spec-1.1.0",
+  "sha256": "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49",
+  "downloads": 1246215399,
+  "edition": "2024",
+  "rs_files": 4
+ },
+ {
+  "name": "errno",
+  "version": "0.3.15",
+  "sha256": "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776",
+  "downloads": 1243669862,
+  "edition": "2018",
+  "rs_files": 6
+ },
+ {
+  "name": "futures-channel",
+  "version": "0.3.34",
+  "sha256": "b1f9e3d69d39e4862ffed03ed071a76f9a13ba1d9109d355b0f0aa6b15e393c4",
+  "downloads": 1241846004,
+  "edition": "2018",
+  "rs_files": 12
+ },
+ {
+  "name": "futures-sink",
+  "version": "0.3.34",
+  "sha256": "1944426bf7d03f1d14f708785e4b33efd750b36d48a157b836b3efc15ede8e1d",
+  "downloads": 1240994857,
+  "edition": "2018",
+  "rs_files": 1
+ },
+ {
+  "name": "url",
+  "version": "2.5.9",
+  "sha256": "f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a",
+  "downloads": 1232586469,
+  "edition": "2018",
+  "rs_files": 9
+ },
+ {
+  "name": "tracing-core",
+  "version": "0.1.37",
+  "sha256": "35ce68ad442924d0ecb5b35745e9f6c4acff2825ebb76cfccafacef9eed5315f",
+  "downloads": 1229935386,
+  "edition": "2018",
+  "rs_files": 19
+ },
+ {
+  "name": "time",
+  "version": "0.3.55",
+  "sha256": "cdb87b95ec50ddfa440816d227a17b2ccbdda963a316a727fda0fc4334f7d134",
+  "downloads": 1221389985,
+  "edition": "2024",
+  "rs_files": 164
+ },
+ {
+  "name": "tracing",
+  "version": "0.1.45",
+  "sha256": "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77",
+  "downloads": 1219344922,
+  "edition": "2018",
+  "rs_files": 37
+ },
+ {
+  "name": "ppv-lite86",
+  "version": "0.2.21",
+  "sha256": "85eae3c4ed2f50dcfe72643da4befc30deadb458a9b590d720cde2f2b1e97da9",
+  "downloads": 1216015029,
+  "edition": "2021",
+  "rs_files": 6
+ },
+ {
+  "name": "rustc-hash",
+  "version": "2.1.5",
+  "sha256": "2af34bff64b5830c0d8e220b4e63492bc310b6abc7a97cd7dd4e28899b98ffbf",
+  "downloads": 1206800312,
+  "edition": "2021",
+  "rs_files": 3
+ },
+ {
+  "name": "clap_lex",
+  "version": "1.1.2",
+  "sha256": "e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79",
+  "downloads": 1199252677,
+  "edition": "2024",
+  "rs_files": 2
+ },
+ {
+  "name": "toml_edit",
+  "version": "0.25.22+spec-1.1.0",
+  "sha256": "6b9e2f174230a9e221833335599d494f42b5888d57ba05bad4ea1eea52708a79",
+  "downloads": 1194641008,
+  "edition": "2024",
+  "rs_files": 38
+ },
+ {
+  "name": "futures-io",
+  "version": "0.3.34",
+  "sha256": "53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed",
+  "downloads": 1175877376,
+  "edition": "2018",
+  "rs_files": 1
+ },
+ {
+  "name": "form_urlencoded",
+  "version": "1.2.3",
+  "sha256": "afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e",
+  "downloads": 1152070371,
+  "edition": "2018",
+  "rs_files": 1
+ }
+]
