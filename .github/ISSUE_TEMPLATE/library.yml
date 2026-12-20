@@ -1,0 +1,17 @@
+name: Ask for a library
+description: Ask for a Rust library to be added to the table.
+title: "Add library: "
+labels: [library]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name and version
+      description: As on crates.io.
+      placeholder: hex 0.4.3
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you use it for on Rattle?

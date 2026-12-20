@@ -1,4 +1,6 @@
 {
+ "tested": "2026-12-19",
+ "rattle": "3237c14",
  "crates": {
   "hashbrown": {
    "status": "a dependency stops it",

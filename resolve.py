@@ -1,9 +1,10 @@
 """A small Cargo resolver for the fetched crates: default features, x86_64 Linux (gnu), no dev-dependencies."""
 import json, re, tomllib
 import os
-CR, TOML, EXTRA = {}, {}, json.load(open("extra.json")) if os.path.exists("extra.json") else []
+CR, TOML = {}, {}
+EXTRA, MORE = (json.load(open(f)) if os.path.exists(f) else [] for f in ("extra.json", "more.json"))
 def load():
-    for c in json.load(open("crates.json")) + EXTRA:
+    for c in json.load(open("crates.json")) + EXTRA + MORE:
         CR[c["name"]] = c; TOML[c["name"]] = tomllib.load(open(f'crates/{c["name"]}-{c["version"]}/Cargo.toml', "rb"))
 load()
 ON = {"unix", "target_thread_local", 'target_os="linux"', 'target_arch="x86_64"', 'target_env="gnu"', 'target_family="unix"', 'target_pointer_width="64"', 'target_endian="little"', 'target_vendor="unknown"',
@@ -72,11 +73,4 @@ def resolve(root):
     return F, E, miss
 if __name__ == "__main__":
     assert cfg('cfg(all(unix, not(target_os = "aix")))') and not cfg("cfg(windows)") and fits("0.2.3", "0.2.9") and not fits("0.2", "0.3.1") and fits("1", "1.9.0") and fits(">=1, <3", "2.0.0")
-    from collections import defaultdict
-    M = defaultdict(set); n = 0
-    for c in CR:
-        F, E, miss = resolve(c); n += bool(miss)
-        for by, p, r in miss: M[(p, r)].add(by)
-    print(n, "of 100 need something we don't have:")
-    for k, v in sorted(M.items(), key=lambda x: -len(x[1])): print("  ", k, "needed by", sorted(v), "| have", CR[k[0]]["version"] if k[0] in CR else None)
-    for c in ("hashbrown", "regex", "rand", "tokio", "serde_json", "idna"): F, E, _ = resolve(c); print(c, {k: sorted(v) for k, v in F.items()})
+    print("ok")
