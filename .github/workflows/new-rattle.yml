@@ -1,0 +1,28 @@
+name: Look for a new Rattle build
+on:
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: |
+          set -euo pipefail
+          ours=$(jq -r .tag rattle-version.json)
+          newest=$(gh api repos/mikamika06/rattleup/releases --jq '[.[] | select(.tag_name | test("^rattle-[0-9a-f]+$"))] | sort_by(.published_at) | last | .tag_name')
+          echo "ours: $ours, newest: $newest"
+          [ "$newest" != "$ours" ] || exit 0
+          title="New Rattle build: $newest"
+          [ "$(gh issue list --state all --limit 500 --json title --jq '.[].title' | grep -cxF "$title" || true)" = 0 ] || exit 0
+          gh issue create --title "$title" --body "rattleup has a newer build than the one we test. CONTRIBUTING.md explains how to move to it."

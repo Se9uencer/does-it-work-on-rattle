@@ -1,0 +1,2 @@
+# Libraries to test besides the top 100. One per line: the name, a space, and the exact version on crates.io.
+# Example: hex 0.4.3

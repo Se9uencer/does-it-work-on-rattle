@@ -1,0 +1,22 @@
+name: Report a mistake
+description: A result, reason or workaround in the table is wrong.
+title: "Mistake: "
+labels: [mistake]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Which library?
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: show
+    attributes:
+      label: How can I see it for myself?
+      description: The commands you ran, what Rattle printed, and which Rattle commit you used.

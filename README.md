@@ -2,7 +2,9 @@
 
 **I tried the 100 most downloaded Rust libraries on [Rattle](https://github.com/anthropics/rattle), Anthropic's new Rust-like language. 11 work today.**
 
-Open [`index.html`](index.html) to search the full table. It shows what stops each library that doesn't work, and for problems in a library's own code, the exact line.
+**[Search the full table](https://se9uencer.github.io/does-it-work-on-rattle/).** It shows what stops each library that doesn't work, and for problems in a library's own code, the exact line. Some libraries also have a tested workaround.
+
+**You can add to it.** [Suggest a workaround or a library](CONTRIBUTING.md), and GitHub tests it with Rattle automatically.
 
 | Result | Libraries |
 |---|---:|
@@ -13,7 +15,7 @@ Open [`index.html`](index.html) to search the full table. It shows what stops ea
 
 The 11 that work: `bitflags`, `cfg-if`, `equivalent`, `fastrand`, `rustc-hash`, `ryu`, `scopeguard`, `semver`, `strsim`, `toml_datetime` and `unicode-ident`.
 
-Tested on 19 December 2026 with Rattle commit `3237c14`. Rattle is a research preview and changes quickly, so newer versions may do better.
+These are the results from 19 December 2026, with Rattle commit `3237c14`. Rattle is a research preview and changes quickly, so the online table may be newer.
 
 ## What stops the rest
 
@@ -37,34 +39,30 @@ These are limits of Rattle today, not faults in the libraries.
 
 You need Python 3.11 or newer, Docker that can run x86-64 Linux programs with AVX2, about 5 GB of free disk space, and Docker's memory limit set to 14 GB or more. I ran it on an Apple M3 Max, where Docker uses Rosetta.
 
-1. Download the Rattle toolchain (about 1 GB) and unpack it. This is an unofficial build by [rattleup](https://github.com/mikamika06/rattleup).
+In this folder, run:
 
-   ```sh
-   curl -LO https://github.com/mikamika06/rattleup/releases/download/rattle-3237c1496/rattle-x86_64-linux.tar.gz
-   echo "fd8940895869c128ae6f43b01366ef292168f139a247633582601b729179fcca  rattle-x86_64-linux.tar.gz" | shasum -a 256 -c
-   tar xzf rattle-x86_64-linux.tar.gz
-   export RATTLE="$PWD/rattle-x86_64-linux"
-   ```
+```sh
+python3 get_rattle.py     # downloads Rattle (1.2 GB) and checks it
+python3 fetch.py          # downloads the same library versions from crates.io
+python3 table.py          # compiles everything and writes table.json
+python3 run_examples.py   # runs the test programs and workarounds
+python3 page.py           # writes index.html
+```
 
-2. In this folder, run:
+The Rattle build is an unofficial one, by [rattleup](https://github.com/mikamika06/rattleup). It runs inside Docker with no network access. `table.py` first checks itself on nine tiny libraries with known answers, and stops if any result is wrong.
 
-   ```sh
-   python3 fetch.py        # downloads the same library versions from crates.io
-   python3 table.py        # compiles everything and writes table.json
-   python3 page.py         # writes index.html
-   python3 smoke_test.py   # runs the 11 that work
-   ```
-
-Rattle runs inside Docker with no network access. `table.py` first checks itself on nine tiny libraries with known answers, and stops if any result is wrong.
-
-To test today's top 100 instead, run `python3 pick_top.py 100`, delete `extra.json`, run `python3 fetch_deps.py`, and then run the steps above from `table.py`. `page.py` and `smoke_test.py` have the date, the Rattle version and the 11 libraries written in, so update those too.
+To test today's top 100 instead, run `python3 pick_top.py 100`, delete `extra.json`, and then run the steps above from `fetch.py`.
 
 ## Files
 
 | File | What it does |
 |---|---|
 | `table.json` | Every result, with Rattle's full error messages |
-| `crates.json`, `extra.json` | The exact versions and checksums of the 100 libraries and 58 helpers |
+| `crates.json`, `extra.json` | The exact versions and checksums of the 100 libraries and their helpers |
+| `more-libraries.txt` | Libraries people asked for |
+| `workarounds/` | Tested programs that do a library's job without it |
+| `smoke-test/` | A small test program for each library that works |
+| `rattle-version.json` | Which Rattle build is tested |
 | `resolve.py` | Works out dependencies and features, like a small Cargo |
 | `box.py` | Runs Rattle inside Docker |
 

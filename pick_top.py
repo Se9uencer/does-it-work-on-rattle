@@ -1,4 +1,4 @@
-"""Refresh crates.json with today's N most-downloaded crates (latest stable versions). Then delete extra.json and run fetch_deps.py."""
+"""Refresh crates.json with today's N most-downloaded crates (latest stable versions). Then delete extra.json and run fetch.py."""
 import hashlib, io, json, pathlib, sys, tarfile, time, urllib.request as u
 N = int(sys.argv[1]); out = pathlib.Path("crates"); H = {"User-Agent": "does-it-work-on-rattle"}
 def get(url):
