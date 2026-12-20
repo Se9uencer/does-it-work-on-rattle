@@ -70,6 +70,6 @@ To test today's top 100 instead, run `python3 pick_top.py 100`, delete `extra.js
 
 [rust-on-rattle](https://github.com/vibed-and-tested/rust-on-rattle) goes further on 20 small libraries, and checks proofs too. [rust2rattle](https://github.com/cykaan/rust2rattle) helps get a Rust project ready for Rattle.
 
-Unofficial, and not affiliated with Anthropic or any of these libraries. Built with Claude.
+Unofficial, and not affiliated with Anthropic or any of these libraries.
 
 [MIT license](LICENSE). It doesn't cover the lines of library code quoted in the results, which belong to their authors.
